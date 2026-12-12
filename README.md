@@ -7,7 +7,7 @@ Actualmente me encuentro desarrollándome en el mundo del Desarrollo Web. Tengo 
 ### 🚀 Sobre mí
 
 - 🔭 **Ultimo proyecto:** [Mi portafolio web](https://juliandonati.me/)
-- 🌱 **Actualmente aprendiendo:** Dando el salto hacia el Frontend con **React y TypeScript**.
+- 🌱 **Actualmente aprendiendo:** Creación de Backends que escalen rápido desde 0 con **GoLang**.
 - ⚙️ **Mi enfoque técnico:** Backend robusto con **Java, Spring Boot e Hibernate**.
 
 ---
